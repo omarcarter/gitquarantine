@@ -27,7 +27,7 @@ It focuses on local Git repositories and supports untracked, modified, and stage
 ## Installation
 
 ```bash
-git clone https://github.com/<org>/gitquarantine.git
+git clone https://github.com/omarcarter/gitquarantine.git
 cd gitquarantine
 python -m pip install -e '.[dev]'
 ```
