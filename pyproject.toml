@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitquarantine"
+version = "0.1.0"
+description = "Quarantine, inspect, and restore Git changes across branches or stashes."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "ProjectCreationAgent" }]
+keywords = ["git", "cli", "workflow", "quarantine"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Version Control :: Git",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+gitquarantine = "gitquarantine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gitquarantine*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
